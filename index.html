@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sachin Rawat | Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <strong>SR<span>.</span></strong>
+    <nav><a href="#work">Work</a><a href="#about">About</a>
+      <button aria-label="Dark mode" aria-pressed="false">☾</button>
+    </nav>
+  </header>
+  <main>
+    <section class="intro">
+      <div>
+        <small>Full Stack Developer</small>
+        <h1>Sachin Rawat<span>.</span></h1>
+        <p>I build enterprise web applications with Angular, ASP.NET Core, SQL Server and Azure.</p>
+        <a class="cta" href="#work">Explore my work　↓</a>
+      </div>
+      <svg viewBox="0 0 400 350" aria-hidden="true">
+        <defs>
+          <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+            <circle cx="8" cy="8" r="1" fill="currentColor" opacity=".25"/>
+          </pattern>
+          <g id="layer" stroke="#123e36" stroke-width="2" stroke-linejoin="round">
+            <path d="M52 88v23l148 75 148-75V88" fill="#154c40"/>
+            <path d="M52 88l148 75 148-75-148-75Z"/>
+            <path d="M200 163v23" stroke="#79cb99"/>
+            <path d="M305 122l24-12" stroke="#d1ff8e" stroke-width="4"/>
+          </g>
+        </defs>
+        <rect width="400" height="350" fill="url(#dots)"/>
+        <use href="#layer" y="146" fill="#71bca1"/>
+        <use href="#layer" y="78" fill="#f1f7dd"/>
+        <use href="#layer" y="10" fill="#c3fa84"/>
+        <path d="M171 79l-37 19 37 19m58-38 37 19-37 19m-7-51-44 64" fill="none" stroke="#123e36" stroke-width="9" stroke-linejoin="round"/>
+      </svg>
+    </section>
+    <section id="work">
+      <h2>Selected work</h2>
+      <details>
+        <summary>Transportation management</summary>
+        <p>I developed trip management, dispatch and movement tracking features. I also optimized SQL Server queries and stored procedures.</p>
+      </details>
+      <details>
+        <summary>GST accounting</summary>
+        <p>I helped migrate an ASP.NET Web Forms application to Angular and .NET, moved document storage to Azure Blob Storage and built financial reports.</p>
+      </details>
+      <details>
+        <summary>AI document processing</summary>
+        <p>I used Azure Functions to process documents in batches from email or on a schedule. I built Angular components for uploading documents and exporting results to Excel, JSON and APIs.</p>
+      </details>
+    </section>
+    <section id="about">
+      <h2>About me</h2>
+      <p>My work spans Angular interfaces, REST APIs in C# and database design. I also review code and mentor junior developers.</p>
+      <p>I hold a B.Tech in Computer Science and Engineering from Graphic Era Hill University.</p>
+    </section>
+  </main>
+  <footer>Sachin Rawat <a href="#">Back to top ↑</a></footer>
+</body>
+</html>
